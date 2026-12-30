@@ -1,0 +1,726 @@
+{"query_id": "Q-REAL-0001", "candidates": ["sku-00432", "sku-09182"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0002", "candidates": ["sku-00859", "sku-06717", "sku-01136", "sku-02984", "sku-08654"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0003", "candidates": ["sku-04664", "sku-06416", "sku-04239", "sku-03651"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0004", "candidates": ["sku-09680", "sku-05385", "sku-01008", "sku-06063", "sku-04638"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0005", "candidates": ["sku-02395", "sku-04880"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0006", "candidates": ["sku-00407", "sku-03133"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0007", "candidates": ["sku-01279", "sku-08020", "sku-08552"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0008", "candidates": ["sku-01870", "sku-06531", "sku-02706"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0009", "candidates": ["sku-05353", "sku-09003", "sku-07923", "sku-00081", "sku-09402"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0010", "candidates": ["sku-06435"], "decision": "auto_accept", "selected_id": "sku-06435"}
+{"query_id": "Q-REAL-0011", "candidates": ["sku-02284", "sku-02090", "sku-01003", "sku-04703", "sku-04036"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0012", "candidates": ["sku-06958", "sku-03765", "sku-09093", "sku-08199"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0013", "candidates": ["sku-06958", "sku-03765", "sku-09093", "sku-08199", "sku-08696"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0014", "candidates": ["sku-03668", "sku-08687"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0015", "candidates": ["sku-00893"], "decision": "auto_accept", "selected_id": "sku-00893"}
+{"query_id": "Q-REAL-0016", "candidates": ["sku-06276", "sku-06553", "sku-00450", "sku-08204", "sku-01676"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0017", "candidates": ["sku-04424"], "decision": "auto_accept", "selected_id": "sku-04424"}
+{"query_id": "Q-REAL-0018", "candidates": ["sku-02494", "sku-08782", "sku-05580", "sku-02347"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0019", "candidates": ["sku-05465", "sku-08212"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0020", "candidates": ["sku-02946"], "decision": "auto_accept", "selected_id": "sku-02946"}
+{"query_id": "Q-REAL-0021", "candidates": ["sku-08335", "sku-03075"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0022", "candidates": ["sku-05029"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0023", "candidates": ["sku-00196", "sku-03042"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0024", "candidates": ["sku-07263"], "decision": "auto_accept", "selected_id": "sku-07263"}
+{"query_id": "Q-REAL-0025", "candidates": ["sku-05029"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0026", "candidates": ["sku-08340", "sku-07938", "sku-01015", "sku-02206", "sku-04477", "sku-07332", "sku-08386"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0027", "candidates": ["sku-06053", "sku-06323"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0028", "candidates": ["sku-02853", "sku-07575", "sku-03911", "sku-03019", "sku-03449", "sku-02290", "sku-09579"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0029", "candidates": ["sku-02630", "sku-09030"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0030", "candidates": ["sku-08340", "sku-07938", "sku-01015", "sku-02206"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0031", "candidates": ["sku-02400", "sku-05678"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0032", "candidates": ["sku-02630", "sku-09030", "sku-06914", "sku-01924"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0033", "candidates": ["sku-06118", "sku-08922", "sku-09097", "sku-04192", "sku-03552", "sku-08440", "sku-07103", "sku-01600"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0034", "candidates": ["sku-02853", "sku-07575", "sku-03911", "sku-03019", "sku-03449", "sku-02290", "sku-09579"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0035", "candidates": ["sku-02349", "sku-02489"], "decision": "auto_accept", "selected_id": "sku-02349"}
+{"query_id": "Q-REAL-0036", "candidates": ["sku-02481"], "decision": "auto_accept", "selected_id": "sku-02481"}
+{"query_id": "Q-REAL-0037", "candidates": ["sku-08737", "sku-00208", "sku-00470", "sku-06855", "sku-01157", "sku-00946"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0038", "candidates": ["sku-06331", "sku-05835", "sku-07715", "sku-02772"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0039", "candidates": ["sku-02350", "sku-06835", "sku-02944", "sku-09000", "sku-07667"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0040", "candidates": ["sku-02084", "sku-00458"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0041", "candidates": ["sku-01326", "sku-01498", "sku-01486", "sku-08910", "sku-03254"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0042", "candidates": ["sku-01326", "sku-01498", "sku-01486", "sku-05331", "sku-09403"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0043", "candidates": ["sku-07776", "sku-09463", "sku-02839", "sku-06016", "sku-00098"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0044", "candidates": ["sku-07776", "sku-09463", "sku-05589", "sku-07198", "sku-02495"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0045", "candidates": ["sku-06493", "sku-07820", "sku-00386", "sku-08497", "sku-06213"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0046", "candidates": ["sku-03159", "sku-08262", "sku-07205", "sku-09101", "sku-06254"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0047", "candidates": ["sku-07951", "sku-07884"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0048", "candidates": ["sku-03536", "sku-07625", "sku-02310", "sku-06582", "sku-09499", "sku-07612"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0049", "candidates": ["sku-07988"], "decision": "auto_accept", "selected_id": "sku-07988"}
+{"query_id": "Q-REAL-0050", "candidates": ["sku-02737", "sku-02183", "sku-02128", "sku-02181"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0051", "candidates": ["sku-09572", "sku-03269", "sku-04009"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0052", "candidates": ["sku-04380", "sku-01273"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0053", "candidates": ["sku-03362"], "decision": "auto_accept", "selected_id": "sku-03362"}
+{"query_id": "Q-REAL-0054", "candidates": ["sku-08618", "sku-08411"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0055", "candidates": ["sku-07983"], "decision": "auto_accept", "selected_id": "sku-07983"}
+{"query_id": "Q-REAL-0056", "candidates": ["sku-00530", "sku-01134", "sku-05789", "sku-01530"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0057", "candidates": ["sku-04510", "sku-08816"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0058", "candidates": ["sku-05700", "sku-02740", "sku-03473"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0059", "candidates": ["sku-07537", "sku-02117"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0060", "candidates": ["sku-08788"], "decision": "auto_accept", "selected_id": "sku-08788"}
+{"query_id": "Q-REAL-0061", "candidates": ["sku-09432"], "decision": "auto_accept", "selected_id": "sku-09432"}
+{"query_id": "Q-REAL-0062", "candidates": ["sku-04912", "sku-03023"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0063", "candidates": ["sku-01070"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0064", "candidates": ["sku-05026"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0065", "candidates": ["sku-08653", "sku-03815"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0066", "candidates": ["sku-02347", "sku-08629", "sku-06567"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0067", "candidates": ["sku-00084", "sku-07137", "sku-07698"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0068", "candidates": ["sku-07871", "sku-00581"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0069", "candidates": ["sku-09340"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0070", "candidates": ["sku-07146"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0071", "candidates": ["sku-02906", "sku-05143", "sku-07564", "sku-03457", "sku-01996", "sku-02086", "sku-02595", "sku-09290"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0072", "candidates": ["sku-08979"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0073", "candidates": ["sku-04438"], "decision": "auto_accept", "selected_id": "sku-04438"}
+{"query_id": "Q-REAL-0074", "candidates": ["sku-04615", "sku-07423"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0075", "candidates": ["sku-08251", "sku-03511", "sku-08467", "sku-06272", "sku-03352", "sku-08892", "sku-07851"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0076", "candidates": ["sku-09336", "sku-05396", "sku-09524", "sku-00530", "sku-07954", "sku-01134", "sku-05789", "sku-01530"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0077", "candidates": ["sku-07505"], "decision": "auto_accept", "selected_id": "sku-07505"}
+{"query_id": "Q-REAL-0078", "candidates": ["sku-04244", "sku-05426"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0079", "candidates": ["sku-00614", "sku-05039", "sku-01067"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0080", "candidates": ["sku-08788", "sku-05556", "sku-00860", "sku-05552"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0081", "candidates": ["sku-02364", "sku-02397", "sku-07939", "sku-00371", "sku-06265", "sku-05219", "sku-07023"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0082", "candidates": ["sku-00050"], "decision": "auto_accept", "selected_id": "sku-00050"}
+{"query_id": "Q-REAL-0083", "candidates": ["sku-08381", "sku-01822", "sku-04393", "sku-00442", "sku-04038", "sku-06857", "sku-03198", "sku-03642"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0084", "candidates": ["sku-07592", "sku-07381"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0085", "candidates": ["sku-05705", "sku-03698"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0086", "candidates": ["sku-02646", "sku-02144", "sku-08631", "sku-04150", "sku-03117", "sku-00981"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0087", "candidates": ["sku-02737", "sku-02183", "sku-02128", "sku-09572", "sku-02181", "sku-03269", "sku-04009"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0088", "candidates": ["sku-07732", "sku-07589", "sku-06418"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0089", "candidates": ["sku-09576", "sku-03362", "sku-05711", "sku-08496", "sku-03839"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0090", "candidates": ["sku-05392", "sku-03836"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0091", "candidates": ["sku-04740", "sku-07490", "sku-02138", "sku-03206", "sku-03909", "sku-08750"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0092", "candidates": ["sku-01266", "sku-03515"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0093", "candidates": ["sku-02395", "sku-04880"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0094", "candidates": ["sku-03159", "sku-07205"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0095", "candidates": ["sku-02687", "sku-04875", "sku-09529", "sku-08696", "sku-00940"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0096", "candidates": ["sku-08696", "sku-00940"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0097", "candidates": ["sku-02687", "sku-08614", "sku-03529", "sku-04875", "sku-09529"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0098", "candidates": ["sku-02549", "sku-03432", "sku-05390"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0099", "candidates": ["sku-02614", "sku-01374", "sku-02764", "sku-01184"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0100", "candidates": ["sku-02706", "sku-02551", "sku-01056"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0101", "candidates": ["sku-06656", "sku-02668", "sku-07323", "sku-03813", "sku-04534", "sku-06519"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0102", "candidates": ["sku-00709", "sku-05433", "sku-02269", "sku-06034", "sku-05061"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0103", "candidates": ["sku-01817", "sku-02198", "sku-00774", "sku-07028"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0104", "candidates": ["sku-03536", "sku-07625", "sku-02310", "sku-06582", "sku-09499", "sku-07612"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0105", "candidates": ["sku-00851", "sku-04307"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0106", "candidates": ["sku-06251"], "decision": "auto_accept", "selected_id": "sku-06251"}
+{"query_id": "Q-REAL-0107", "candidates": ["sku-02741"], "decision": "auto_accept", "selected_id": "sku-02741"}
+{"query_id": "Q-REAL-0108", "candidates": ["sku-02438", "sku-00434"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0109", "candidates": ["sku-03227", "sku-08544", "sku-03807", "sku-07107", "sku-02827", "sku-02377", "sku-04357", "sku-07262", "sku-04552"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0110", "candidates": ["sku-02766", "sku-03027", "sku-07809", "sku-02450", "sku-07533"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0111", "candidates": ["sku-06997", "sku-01187"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0112", "candidates": ["sku-00432", "sku-09182"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0113", "candidates": ["sku-07073", "sku-05091"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0114", "candidates": ["sku-09067", "sku-00596", "sku-02844"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0115", "candidates": ["sku-00156", "sku-02395", "sku-05813", "sku-07085", "sku-04880"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0116", "candidates": ["sku-00709", "sku-05433", "sku-02269", "sku-06034", "sku-05061"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0117", "candidates": ["sku-07959", "sku-00838"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0118", "candidates": ["sku-02687", "sku-04875", "sku-09529", "sku-08696", "sku-00940"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0119", "candidates": ["sku-02906", "sku-05143", "sku-07564", "sku-03457", "sku-01996", "sku-02086", "sku-02595", "sku-09290"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0120", "candidates": ["sku-08979", "sku-03423"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0121", "candidates": ["sku-04438", "sku-01893", "sku-09528"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0122", "candidates": ["sku-04615", "sku-07423"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0123", "candidates": ["sku-06399", "sku-02384", "sku-04499", "sku-04256", "sku-09518", "sku-07944", "sku-00292", "sku-01455", "sku-05478", "sku-04140"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0124", "candidates": ["sku-06783", "sku-02743"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0125", "candidates": ["sku-02395", "sku-04880"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0126", "candidates": ["sku-06493", "sku-00386"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0127", "candidates": ["sku-03159", "sku-07205"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0128", "candidates": ["sku-02347", "sku-08629"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0129", "candidates": ["sku-09273", "sku-00217", "sku-08263", "sku-00730", "sku-01528", "sku-03035"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0130", "candidates": ["sku-07880", "sku-04282", "sku-03558", "sku-01676"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0131", "candidates": ["sku-09277", "sku-01383"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0132", "candidates": ["sku-00346", "sku-01356"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0133", "candidates": ["sku-05997"], "decision": "auto_accept", "selected_id": "sku-05997"}
+{"query_id": "Q-REAL-0134", "candidates": ["sku-09649", "sku-09102"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0135", "candidates": ["sku-02405", "sku-05323", "sku-01583"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0136", "candidates": ["sku-08696", "sku-00940"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0137", "candidates": ["sku-07951", "sku-07884"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0138", "candidates": ["sku-07809"], "decision": "auto_accept", "selected_id": "sku-07809"}
+{"query_id": "Q-REAL-0139", "candidates": ["sku-02706", "sku-02551", "sku-01056"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0140", "candidates": ["sku-09220", "sku-06575"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0141", "candidates": ["sku-00851", "sku-04307"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0142", "candidates": ["sku-07959", "sku-07189", "sku-00877"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0143", "candidates": ["sku-02614", "sku-01374", "sku-02764", "sku-01184"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0144", "candidates": ["sku-00709", "sku-05433", "sku-02269", "sku-06034", "sku-05061"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0145", "candidates": ["sku-02549", "sku-03432", "sku-05390"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0146", "candidates": ["sku-02687", "sku-04875"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0147", "candidates": ["sku-06957", "sku-06826", "sku-04546", "sku-01110"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0148", "candidates": ["sku-01817", "sku-00774", "sku-07028", "sku-02198"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0149", "candidates": ["sku-07515", "sku-07041", "sku-02964"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0150", "candidates": ["sku-00260", "sku-08070", "sku-02775", "sku-06286"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0151", "candidates": ["sku-09032", "sku-06690", "sku-08351", "sku-04688"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0152", "candidates": ["sku-09236", "sku-04552"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0153", "candidates": ["sku-03679", "sku-09236", "sku-05837", "sku-07384"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0154", "candidates": ["sku-05858", "sku-01183", "sku-02047", "sku-06656", "sku-09382"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0155", "candidates": ["sku-02741"], "decision": "auto_accept", "selected_id": "sku-02741"}
+{"query_id": "Q-REAL-0156", "candidates": ["sku-07497"], "decision": "auto_accept", "selected_id": "sku-07497"}
+{"query_id": "Q-REAL-0157", "candidates": ["sku-06251"], "decision": "auto_accept", "selected_id": "sku-06251"}
+{"query_id": "Q-REAL-0158", "candidates": ["sku-01996"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0159", "candidates": ["sku-07939"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0160", "candidates": ["sku-08634", "sku-04956"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0161", "candidates": ["sku-01389", "sku-06402"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0162", "candidates": ["sku-04700"], "decision": "auto_accept", "selected_id": "sku-04700"}
+{"query_id": "Q-REAL-0163", "candidates": ["sku-08251", "sku-08467", "sku-03511"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0164", "candidates": ["sku-04393"], "decision": "auto_accept", "selected_id": "sku-04393"}
+{"query_id": "Q-REAL-0165", "candidates": ["sku-03362"], "decision": "auto_accept", "selected_id": "sku-03362"}
+{"query_id": "Q-REAL-0166", "candidates": ["sku-03624"], "decision": "auto_accept", "selected_id": "sku-03624"}
+{"query_id": "Q-REAL-0167", "candidates": ["sku-01304"], "decision": "auto_accept", "selected_id": "sku-01304"}
+{"query_id": "Q-REAL-0168", "candidates": ["sku-03276"], "decision": "auto_accept", "selected_id": "sku-03276"}
+{"query_id": "Q-REAL-0169", "candidates": ["sku-08624"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0170", "candidates": ["sku-01855"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0171", "candidates": ["sku-00310"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0172", "candidates": ["sku-08357"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0173", "candidates": ["sku-08481"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0174", "candidates": ["sku-02747"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0175", "candidates": ["sku-09371", "sku-03794", "sku-06491", "sku-02562"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0176", "candidates": ["sku-03644"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0177", "candidates": ["sku-08839", "sku-04766"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0178", "candidates": ["sku-00470"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0179", "candidates": ["sku-07159", "sku-01126", "sku-04690"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0180", "candidates": ["sku-03534", "sku-02475", "sku-07002", "sku-06934"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0181", "candidates": ["sku-01364", "sku-06529", "sku-06891", "sku-00139", "sku-03411"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0182", "candidates": ["sku-00474", "sku-03618", "sku-08931", "sku-08055", "sku-04227", "sku-01381"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0183", "candidates": ["sku-05549", "sku-02200", "sku-01055", "sku-00213", "sku-09075"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0184", "candidates": ["sku-00820"], "decision": "auto_accept", "selected_id": "sku-00820"}
+{"query_id": "Q-REAL-0185", "candidates": ["sku-06769"], "decision": "auto_accept", "selected_id": "sku-06769"}
+{"query_id": "Q-REAL-0186", "candidates": ["sku-06692"], "decision": "auto_accept", "selected_id": "sku-06692"}
+{"query_id": "Q-REAL-0187", "candidates": ["sku-01154"], "decision": "auto_accept", "selected_id": "sku-01154"}
+{"query_id": "Q-REAL-0188", "candidates": ["sku-08146"], "decision": "auto_accept", "selected_id": "sku-08146"}
+{"query_id": "Q-REAL-0189", "candidates": ["sku-05132"], "decision": "auto_accept", "selected_id": "sku-05132"}
+{"query_id": "Q-REAL-0190", "candidates": ["sku-02527", "sku-06576"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0191", "candidates": ["sku-04501", "sku-04271", "sku-07461", "sku-08195"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0192", "candidates": ["sku-07159", "sku-01126", "sku-04690"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0193", "candidates": ["sku-06617", "sku-02723"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0194", "candidates": ["sku-06280", "sku-07226"], "decision": "auto_accept", "selected_id": "sku-06280"}
+{"query_id": "Q-REAL-0195", "candidates": ["sku-06934"], "decision": "auto_accept", "selected_id": "sku-06934"}
+{"query_id": "Q-REAL-0196", "candidates": ["sku-00139"], "decision": "auto_accept", "selected_id": "sku-00139"}
+{"query_id": "Q-REAL-0197", "candidates": ["sku-08016"], "decision": "auto_accept", "selected_id": "sku-08016"}
+{"query_id": "Q-REAL-0198", "candidates": ["sku-06381", "sku-05579", "sku-06744"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0199", "candidates": ["sku-08931"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0200", "candidates": ["sku-02200", "sku-09075"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0201", "candidates": ["sku-03267"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0202", "candidates": ["sku-08931", "sku-02111"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0203", "candidates": ["sku-02200", "sku-09075", "sku-00321"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0204", "candidates": ["sku-03267", "sku-03055"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0205", "candidates": ["sku-06169", "sku-06175"], "decision": "auto_accept", "selected_id": "sku-06169"}
+{"query_id": "Q-REAL-0206", "candidates": ["sku-00715"], "decision": "auto_accept", "selected_id": "sku-00715"}
+{"query_id": "Q-REAL-0207", "candidates": ["sku-07327"], "decision": "auto_accept", "selected_id": "sku-07327"}
+{"query_id": "Q-REAL-0208", "candidates": ["sku-09356"], "decision": "auto_accept", "selected_id": "sku-09356"}
+{"query_id": "Q-REAL-0209", "candidates": ["sku-03741"], "decision": "auto_accept", "selected_id": "sku-03741"}
+{"query_id": "Q-REAL-0210", "candidates": ["sku-00326"], "decision": "auto_accept", "selected_id": "sku-00326"}
+{"query_id": "Q-REAL-0211", "candidates": ["sku-09349"], "decision": "auto_accept", "selected_id": "sku-09349"}
+{"query_id": "Q-REAL-0212", "candidates": ["sku-07015", "sku-01482"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0213", "candidates": ["sku-02027", "sku-01551"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0214", "candidates": ["sku-04238"], "decision": "auto_accept", "selected_id": "sku-04238"}
+{"query_id": "Q-REAL-0215", "candidates": ["sku-01459", "sku-02265", "sku-08346"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0216", "candidates": ["sku-07872", "sku-06136", "sku-08138", "sku-02300", "sku-06769"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0217", "candidates": ["sku-08221", "sku-07910", "sku-01241", "sku-01313", "sku-06692"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0218", "candidates": ["sku-09638", "sku-08328"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0219", "candidates": ["sku-00793", "sku-05532"], "decision": "auto_accept", "selected_id": "sku-00793"}
+{"query_id": "Q-REAL-0220", "candidates": ["sku-09067", "sku-06934"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0221", "candidates": ["sku-05339", "sku-04690"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0222", "candidates": ["sku-04404"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0223", "candidates": ["sku-06717", "sku-00139"], "decision": "auto_accept", "selected_id": "sku-06717"}
+{"query_id": "Q-REAL-0224", "candidates": ["sku-04516"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0225", "candidates": ["sku-03883", "sku-07126", "sku-00045"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0226", "candidates": ["sku-08586", "sku-08116", "sku-03267"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0227", "candidates": ["sku-02782"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0228", "candidates": ["sku-07126", "sku-07956", "sku-04637", "sku-03883", "sku-00812", "sku-05468", "sku-06867", "sku-00045", "sku-00321"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0229", "candidates": ["sku-08116", "sku-06670", "sku-08473", "sku-08586", "sku-04889", "sku-09521", "sku-02365", "sku-08656", "sku-03055"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0230", "candidates": ["sku-06769", "sku-05388", "sku-02363"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0231", "candidates": ["sku-06692", "sku-08057", "sku-04791"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0232", "candidates": ["sku-02562"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0233", "candidates": ["sku-05532"], "decision": "auto_accept", "selected_id": "sku-05532"}
+{"query_id": "Q-REAL-0234", "candidates": ["sku-06934"], "decision": "auto_accept", "selected_id": "sku-06934"}
+{"query_id": "Q-REAL-0235", "candidates": ["sku-07159", "sku-01126", "sku-04690"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0236", "candidates": ["sku-04765", "sku-05547", "sku-03128", "sku-04404"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0237", "candidates": ["sku-00139"], "decision": "auto_accept", "selected_id": "sku-00139"}
+{"query_id": "Q-REAL-0238", "candidates": ["sku-04516"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0239", "candidates": ["sku-02200", "sku-09075", "sku-03883"], "decision": "auto_accept", "selected_id": "sku-02200"}
+{"query_id": "Q-REAL-0240", "candidates": ["sku-03267"], "decision": "auto_accept", "selected_id": "sku-03267"}
+{"query_id": "Q-REAL-0241", "candidates": ["sku-02782"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0242", "candidates": ["sku-05549", "sku-02200", "sku-01055", "sku-00213", "sku-09075", "sku-00321"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0243", "candidates": ["sku-08862", "sku-05114", "sku-03267", "sku-00067", "sku-09493", "sku-03055"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0244", "candidates": ["sku-02395", "sku-04880"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0245", "candidates": ["sku-06493", "sku-00386"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0246", "candidates": ["sku-03159", "sku-07205"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0247", "candidates": ["sku-08696", "sku-00940"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0248", "candidates": ["sku-07951", "sku-07884"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0249", "candidates": ["sku-07809"], "decision": "auto_accept", "selected_id": "sku-07809"}
+{"query_id": "Q-REAL-0250", "candidates": ["sku-02706", "sku-02551", "sku-01056"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0251", "candidates": ["sku-00709", "sku-05433", "sku-02269", "sku-06034", "sku-05061"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0252", "candidates": ["sku-02549", "sku-03432", "sku-05390"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0253", "candidates": ["sku-02687", "sku-04875"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0254", "candidates": ["sku-02549", "sku-09683", "sku-07990", "sku-03643", "sku-03417"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0255", "candidates": ["sku-03649", "sku-01441", "sku-08943", "sku-05684", "sku-04749"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0256", "candidates": ["sku-06656", "sku-02668", "sku-07323", "sku-03813", "sku-04534", "sku-06519"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0257", "candidates": ["sku-00327", "sku-09066", "sku-03850", "sku-05854", "sku-06017"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0258", "candidates": ["sku-03560", "sku-06674", "sku-01327"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0259", "candidates": ["sku-01817", "sku-00774", "sku-07028", "sku-02198"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0260", "candidates": ["sku-05825", "sku-08276"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0261", "candidates": ["sku-09032", "sku-06690", "sku-08351", "sku-04688"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0262", "candidates": ["sku-03679", "sku-09236", "sku-05837", "sku-07384"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0263", "candidates": ["sku-05219"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0264", "candidates": ["sku-03269"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0265", "candidates": ["sku-08125"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0266", "candidates": ["sku-03583", "sku-01643"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0267", "candidates": ["sku-00442", "sku-04038", "sku-06857", "sku-03642", "sku-05670", "sku-01171"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0268", "candidates": ["sku-05705", "sku-03698"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0269", "candidates": ["sku-00050"], "decision": "auto_accept", "selected_id": "sku-00050"}
+{"query_id": "Q-REAL-0270", "candidates": ["sku-08618"], "decision": "auto_accept", "selected_id": "sku-08618"}
+{"query_id": "Q-REAL-0271", "candidates": ["sku-04380", "sku-01273"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0272", "candidates": ["sku-08200", "sku-03839", "sku-06676"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0273", "candidates": ["sku-07983"], "decision": "auto_accept", "selected_id": "sku-07983"}
+{"query_id": "Q-REAL-0274", "candidates": ["sku-09570"], "decision": "auto_accept", "selected_id": "sku-09570"}
+{"query_id": "Q-REAL-0275", "candidates": ["sku-09272", "sku-00356"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0276", "candidates": ["sku-09163", "sku-03972"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0277", "candidates": ["sku-08454"], "decision": "auto_accept", "selected_id": "sku-08454"}
+{"query_id": "Q-REAL-0278", "candidates": ["sku-01243", "sku-09464"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0279", "candidates": ["sku-02043", "sku-09417"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0280", "candidates": ["sku-09576", "sku-03362", "sku-05711", "sku-08496", "sku-03839"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0281", "candidates": ["sku-02493", "sku-08368", "sku-04599", "sku-05520", "sku-03764"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0282", "candidates": ["sku-03876"], "decision": "auto_accept", "selected_id": "sku-03876"}
+{"query_id": "Q-REAL-0283", "candidates": ["sku-03350"], "decision": "auto_accept", "selected_id": "sku-03350"}
+{"query_id": "Q-REAL-0284", "candidates": ["sku-09378"], "decision": "auto_accept", "selected_id": "sku-09378"}
+{"query_id": "Q-REAL-0285", "candidates": ["sku-01882", "sku-06428", "sku-09399"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0286", "candidates": ["sku-00156", "sku-02395", "sku-04880", "sku-06417", "sku-05299"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0287", "candidates": ["sku-04016", "sku-06909", "sku-07279"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0288", "candidates": ["sku-02549", "sku-03432", "sku-05390"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0289", "candidates": ["sku-06957", "sku-04546", "sku-01110", "sku-06826"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0290", "candidates": ["sku-00709", "sku-05433", "sku-02269", "sku-06034", "sku-05061"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0291", "candidates": ["sku-06493", "sku-00386", "sku-06213", "sku-02820", "sku-02514"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0292", "candidates": ["sku-00260", "sku-08070", "sku-02775", "sku-06286"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0293", "candidates": ["sku-06690", "sku-04688"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0294", "candidates": ["sku-09220", "sku-06575"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0295", "candidates": ["sku-00407", "sku-03133"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0296", "candidates": ["sku-03159", "sku-07205", "sku-06254", "sku-03112"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0297", "candidates": ["sku-02438", "sku-00434"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0298", "candidates": ["sku-02766"], "decision": "auto_accept", "selected_id": "sku-02766"}
+{"query_id": "Q-REAL-0299", "candidates": ["sku-00851", "sku-04307"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0300", "candidates": ["sku-01817", "sku-07028", "sku-02198", "sku-00774"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0301", "candidates": ["sku-01130", "sku-09019"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0302", "candidates": ["sku-02741"], "decision": "auto_accept", "selected_id": "sku-02741"}
+{"query_id": "Q-REAL-0303", "candidates": ["sku-07497"], "decision": "auto_accept", "selected_id": "sku-07497"}
+{"query_id": "Q-REAL-0304", "candidates": ["sku-06251"], "decision": "auto_accept", "selected_id": "sku-06251"}
+{"query_id": "Q-REAL-0305", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-REAL-0306", "candidates": ["sku-02737", "sku-02183", "sku-02128", "sku-09572", "sku-02181", "sku-03269", "sku-04009"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0307", "candidates": ["sku-04380", "sku-01273"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0308", "candidates": ["sku-03362"], "decision": "auto_accept", "selected_id": "sku-03362"}
+{"query_id": "Q-REAL-0309", "candidates": ["sku-08618", "sku-08411"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0310", "candidates": ["sku-07983"], "decision": "auto_accept", "selected_id": "sku-07983"}
+{"query_id": "Q-REAL-0311", "candidates": ["sku-09400", "sku-02224", "sku-09393", "sku-05392", "sku-03836"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0312", "candidates": ["sku-07732", "sku-07589", "sku-06418"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0313", "candidates": ["sku-02364", "sku-02397", "sku-07939", "sku-00371", "sku-06265", "sku-05219", "sku-07023"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0314", "candidates": ["sku-00050"], "decision": "auto_accept", "selected_id": "sku-00050"}
+{"query_id": "Q-REAL-0315", "candidates": ["sku-05705", "sku-03698"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0316", "candidates": ["sku-02646", "sku-02144", "sku-08631", "sku-04150", "sku-03231"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0317", "candidates": ["sku-04740", "sku-07490", "sku-02138", "sku-03206", "sku-03837"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0318", "candidates": ["sku-02489"], "decision": "auto_accept", "selected_id": "sku-02489"}
+{"query_id": "Q-REAL-0319", "candidates": ["sku-01814"], "decision": "auto_accept", "selected_id": "sku-01814"}
+{"query_id": "Q-REAL-0320", "candidates": ["sku-07910"], "decision": "auto_accept", "selected_id": "sku-07910"}
+{"query_id": "Q-REAL-0321", "candidates": ["sku-02350", "sku-06835", "sku-02944", "sku-09000", "sku-07667"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0322", "candidates": ["sku-03644", "sku-04439"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0323", "candidates": ["sku-07950", "sku-00004", "sku-08318", "sku-06280", "sku-07078", "sku-07226"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0324", "candidates": ["sku-04222", "sku-07845", "sku-02564"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0325", "candidates": ["sku-05802", "sku-06175"], "decision": "auto_accept", "selected_id": "sku-05802"}
+{"query_id": "Q-REAL-0326", "candidates": ["sku-05721", "sku-04697", "sku-07214"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0327", "candidates": ["sku-09680"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0328", "candidates": ["sku-06717"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0329", "candidates": ["sku-03883", "sku-07126", "sku-00045"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0330", "candidates": ["sku-08737", "sku-00208", "sku-00470", "sku-06855", "sku-01157", "sku-00946"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0331", "candidates": ["sku-08195"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0332", "candidates": ["sku-04404"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0333", "candidates": ["sku-02350", "sku-06835", "sku-02944", "sku-09000"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0334", "candidates": ["sku-07950", "sku-00004", "sku-08318", "sku-06280", "sku-07078"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0335", "candidates": ["sku-07126", "sku-03883", "sku-00045"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-REAL-0336", "candidates": ["sku-07845", "sku-04222", "sku-02564"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0001", "candidates": ["sku-04222", "sku-00338", "sku-02564", "sku-09573", "sku-07738", "sku-07845", "sku-08991", "sku-07005"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0002", "candidates": ["sku-04542", "sku-05689"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0003", "candidates": ["sku-07059", "sku-05639", "sku-01012", "sku-09084"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0004", "candidates": ["sku-07728", "sku-00382"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0005", "candidates": ["sku-08430", "sku-08795", "sku-04095", "sku-03714", "sku-09240"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0006", "candidates": ["sku-09385", "sku-07117"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0007", "candidates": ["sku-02573", "sku-00596", "sku-02844", "sku-05031", "sku-09067"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0008", "candidates": ["sku-03910", "sku-09706", "sku-03398", "sku-01749", "sku-06236"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0009", "candidates": ["sku-03236", "sku-03950", "sku-00688", "sku-07309", "sku-02251"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0010", "candidates": ["sku-08274", "sku-05334", "sku-04981", "sku-00900"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0011", "candidates": ["sku-04180", "sku-06336"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0012", "candidates": ["sku-05597", "sku-02790", "sku-01948", "sku-03767", "sku-06594"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0013", "candidates": ["sku-09127", "sku-07048", "sku-04160", "sku-08054"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0014", "candidates": ["sku-07325", "sku-05715"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0015", "candidates": ["sku-02473", "sku-06264", "sku-07029", "sku-00098", "sku-07706", "sku-03313", "sku-07139"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0016", "candidates": ["sku-07676", "sku-09100"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0017", "candidates": ["sku-01386", "sku-08034"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0018", "candidates": ["sku-06269", "sku-00656", "sku-09264", "sku-05455", "sku-07109"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0019", "candidates": ["sku-05405", "sku-01090", "sku-09629"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0020", "candidates": ["sku-08261", "sku-09560", "sku-08674", "sku-05989", "sku-08717"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0021", "candidates": ["sku-04528", "sku-08681"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0022", "candidates": ["sku-03820", "sku-08171", "sku-06411", "sku-02120", "sku-08033"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0023", "candidates": ["sku-02360", "sku-04432"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0024", "candidates": ["sku-06997", "sku-01205", "sku-06607", "sku-03539", "sku-06299"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0025", "candidates": ["sku-06152", "sku-01182"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0026", "candidates": ["sku-08586", "sku-04889", "sku-09521", "sku-02365", "sku-08116", "sku-06670", "sku-08473", "sku-08656"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0027", "candidates": ["sku-06243", "sku-09014", "sku-03898"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0028", "candidates": ["sku-08608", "sku-09525", "sku-07286"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0029", "candidates": ["sku-02318", "sku-05692", "sku-08966"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0030", "candidates": ["sku-00768", "sku-06659", "sku-00849"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0031", "candidates": ["sku-05396", "sku-09524", "sku-00530", "sku-01134"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0032", "candidates": ["sku-00868", "sku-02066", "sku-07975"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0033", "candidates": ["sku-05834", "sku-07152", "sku-05000", "sku-03817", "sku-07965"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0034", "candidates": ["sku-06747", "sku-02409"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0035", "candidates": ["sku-09701", "sku-00794"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0036", "candidates": ["sku-08699", "sku-08044", "sku-09018"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0037", "candidates": ["sku-05481", "sku-01005"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0038", "candidates": ["sku-03218", "sku-08838"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0039", "candidates": ["sku-06611", "sku-07482", "sku-09574", "sku-09403", "sku-00635", "sku-09688"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0040", "candidates": ["sku-00407", "sku-07618", "sku-09119", "sku-03133", "sku-07090", "sku-06073", "sku-02492", "sku-06568"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0041", "candidates": ["sku-08377", "sku-02862"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0042", "candidates": ["sku-04467", "sku-08719"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0043", "candidates": ["sku-01196", "sku-06292", "sku-08632", "sku-07870", "sku-03041"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0044", "candidates": ["sku-00379", "sku-04409", "sku-06637", "sku-06149", "sku-03756"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0045", "candidates": ["sku-09168", "sku-02065"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0046", "candidates": ["sku-09192", "sku-03458", "sku-00641", "sku-09296"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0047", "candidates": ["sku-09133", "sku-01751", "sku-07269", "sku-01711"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0048", "candidates": ["sku-07070", "sku-08890", "sku-09448", "sku-00105", "sku-07191"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0049", "candidates": ["sku-08019", "sku-07014", "sku-04258", "sku-01927", "sku-03345", "sku-08791"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0050", "candidates": ["sku-01284", "sku-05168"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0051", "candidates": ["sku-08745", "sku-04462", "sku-08009"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0052", "candidates": ["sku-04498", "sku-08647"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0053", "candidates": ["sku-03437", "sku-01515", "sku-02999", "sku-05259"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0054", "candidates": ["sku-03754", "sku-08245"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0055", "candidates": ["sku-07503", "sku-03324"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0056", "candidates": ["sku-02558", "sku-03446", "sku-06570", "sku-05824", "sku-07700"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0057", "candidates": ["sku-08181", "sku-05929", "sku-00520", "sku-07288", "sku-09306"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0058", "candidates": ["sku-03400", "sku-01198"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0059", "candidates": ["sku-07643", "sku-04104", "sku-01736", "sku-08443", "sku-02359"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0060", "candidates": ["sku-04847", "sku-03496"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0061", "candidates": ["sku-04221", "sku-08279"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0062", "candidates": ["sku-01748", "sku-04063", "sku-02702", "sku-03165", "sku-07116"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0063", "candidates": ["sku-01302", "sku-08557", "sku-06878", "sku-08985"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0064", "candidates": ["sku-06277", "sku-02776"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0065", "candidates": ["sku-06832", "sku-05133", "sku-05265", "sku-09166"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0066", "candidates": ["sku-09564", "sku-07387", "sku-00151", "sku-02240", "sku-06006"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0067", "candidates": ["sku-08636", "sku-09051"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0068", "candidates": ["sku-01278", "sku-00712", "sku-06665"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0069", "candidates": ["sku-07833", "sku-02996"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0070", "candidates": ["sku-01274", "sku-01028", "sku-07180", "sku-07955", "sku-03562"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0071", "candidates": ["sku-04335", "sku-07297", "sku-03359", "sku-07520", "sku-08540"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0072", "candidates": ["sku-01534", "sku-04194"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0073", "candidates": ["sku-01663", "sku-05640", "sku-01066", "sku-03382", "sku-05067"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0074", "candidates": ["sku-02380", "sku-09530", "sku-02838", "sku-01574", "sku-00758"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0075", "candidates": ["sku-09403", "sku-00635", "sku-09688", "sku-06611", "sku-07482", "sku-09574"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0076", "candidates": ["sku-02282", "sku-06359", "sku-04545", "sku-01314"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0077", "candidates": ["sku-03044", "sku-00684", "sku-06458", "sku-07114", "sku-07514"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0078", "candidates": ["sku-07033", "sku-08845", "sku-04041", "sku-09040", "sku-09361"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0079", "candidates": ["sku-06958", "sku-03765", "sku-08401", "sku-02195", "sku-02709", "sku-06249", "sku-07213", "sku-05768"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0080", "candidates": ["sku-06930", "sku-01117", "sku-03763", "sku-06667"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0081", "candidates": ["sku-01678", "sku-03594", "sku-07785", "sku-03938", "sku-01854"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0082", "candidates": ["sku-07680", "sku-07571", "sku-02870"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0083", "candidates": ["sku-05377", "sku-07546", "sku-03610", "sku-03331", "sku-01782"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0084", "candidates": ["sku-01346", "sku-01395", "sku-03233"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0085", "candidates": ["sku-00709", "sku-02614", "sku-05385", "sku-06063", "sku-04638", "sku-00072", "sku-09680", "sku-05433", "sku-02269", "sku-06034"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0086", "candidates": ["sku-04049", "sku-05154", "sku-03720"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0087", "candidates": ["sku-02516", "sku-00920", "sku-00640", "sku-01888", "sku-05069", "sku-01664"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0088", "candidates": ["sku-08337", "sku-00943", "sku-01939"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0089", "candidates": ["sku-05180", "sku-02112"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0090", "candidates": ["sku-04100", "sku-06237", "sku-08155", "sku-03805"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0091", "candidates": ["sku-09122", "sku-07183"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0092", "candidates": ["sku-03870", "sku-00182"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0093", "candidates": ["sku-06514", "sku-04039", "sku-07604"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0094", "candidates": ["sku-07054", "sku-05516"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0095", "candidates": ["sku-01128", "sku-05210"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0096", "candidates": ["sku-02267", "sku-00215", "sku-08724", "sku-06232"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0097", "candidates": ["sku-00188", "sku-00234"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0098", "candidates": ["sku-03111", "sku-07611"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0099", "candidates": ["sku-05839", "sku-02771", "sku-06804", "sku-08434"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0100", "candidates": ["sku-07406", "sku-08520", "sku-02000"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0101", "candidates": ["sku-05980", "sku-08013"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0102", "candidates": ["sku-04963", "sku-02799", "sku-04975", "sku-01658"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0103", "candidates": ["sku-08209", "sku-06241"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0104", "candidates": ["sku-01752", "sku-01121"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0105", "candidates": ["sku-06879", "sku-05378", "sku-06821"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0106", "candidates": ["sku-02044", "sku-08590"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0107", "candidates": ["sku-09069", "sku-06024"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0108", "candidates": ["sku-05589", "sku-07198"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0109", "candidates": ["sku-07185", "sku-04776"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0110", "candidates": ["sku-02659", "sku-06150"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0111", "candidates": ["sku-04942", "sku-00815", "sku-09623"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0112", "candidates": ["sku-07259", "sku-04762", "sku-06976"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0113", "candidates": ["sku-04608", "sku-07487"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0114", "candidates": ["sku-05593", "sku-03000", "sku-04748"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0115", "candidates": ["sku-03848", "sku-01377", "sku-06220"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0116", "candidates": ["sku-05860", "sku-00719"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0117", "candidates": ["sku-07782", "sku-05843"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0118", "candidates": ["sku-08714", "sku-05548", "sku-08599"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0119", "candidates": ["sku-07422", "sku-03144", "sku-08161"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0120", "candidates": ["sku-07455", "sku-08989"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0121", "candidates": ["sku-03461", "sku-08642"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0122", "candidates": ["sku-03722", "sku-04867", "sku-04555", "sku-03212"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0123", "candidates": ["sku-05861", "sku-07588"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0124", "candidates": ["sku-06324", "sku-06262"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0125", "candidates": ["sku-06044", "sku-03261", "sku-07395"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0126", "candidates": ["sku-05642", "sku-04813", "sku-03932"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0127", "candidates": ["sku-00698", "sku-03802"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0128", "candidates": ["sku-00876", "sku-08946", "sku-06061", "sku-04755"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0129", "candidates": ["sku-00363", "sku-05762"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0130", "candidates": ["sku-06148", "sku-04208"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0131", "candidates": ["sku-06830", "sku-05983"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0132", "candidates": ["sku-08389", "sku-08479", "sku-08787"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0133", "candidates": ["sku-02784", "sku-07498", "sku-09625"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0134", "candidates": ["sku-03913", "sku-01470", "sku-07446"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0135", "candidates": ["sku-07175", "sku-08984"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0136", "candidates": ["sku-03535", "sku-08487"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0137", "candidates": ["sku-00109", "sku-07212", "sku-07555"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0138", "candidates": ["sku-00553", "sku-03828"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0139", "candidates": ["sku-02060", "sku-02540"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-AMBIG-0140", "candidates": ["sku-03979", "sku-03318"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0001", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0002", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0003", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0004", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0005", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0006", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0007", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0008", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0009", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0010", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0011", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0012", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0013", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0014", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0015", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0016", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0017", "candidates": ["sku-01775"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0018", "candidates": ["sku-06522"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0019", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0020", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0021", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0022", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0023", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0024", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0025", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0026", "candidates": ["sku-06282"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0027", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0028", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0029", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0030", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0031", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0032", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0033", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0034", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0035", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0036", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0037", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0038", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0039", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0040", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0041", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0042", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0043", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0044", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0045", "candidates": ["sku-06282"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0046", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0047", "candidates": ["sku-05493", "sku-05456", "sku-01886", "sku-05453"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0048", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0049", "candidates": ["sku-05493"], "decision": "auto_accept", "selected_id": "sku-05493"}
+{"query_id": "Q-OOB-0050", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0051", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0052", "candidates": ["sku-05493", "sku-05456", "sku-01886", "sku-05453"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0053", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0054", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0055", "candidates": ["sku-06282"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0056", "candidates": ["sku-05493", "sku-05456", "sku-01886", "sku-05453"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0057", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0058", "candidates": ["sku-01350", "sku-06282"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0059", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0060", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0061", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0062", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0063", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0064", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0065", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0066", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0067", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0068", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0069", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0070", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0071", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0072", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0073", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0074", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0075", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0076", "candidates": ["sku-01350"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0077", "candidates": ["sku-01350"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0078", "candidates": ["sku-06282"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0079", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0080", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0081", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0082", "candidates": ["sku-06522"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0083", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0084", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0085", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0086", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0087", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0088", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0089", "candidates": ["sku-05493", "sku-05456", "sku-01886", "sku-05453"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0090", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0091", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0092", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0093", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0094", "candidates": ["sku-01350"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-OOB-0095", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0096", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0097", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0098", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0099", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-OOB-0100", "candidates": [], "decision": "no_match", "selected_id": null}
+{"query_id": "Q-GB-0001", "candidates": ["sku-06684"], "decision": "auto_accept", "selected_id": "sku-06684"}
+{"query_id": "Q-GB-0002", "candidates": ["sku-01734"], "decision": "auto_accept", "selected_id": "sku-01734"}
+{"query_id": "Q-GB-0003", "candidates": ["sku-01183"], "decision": "auto_accept", "selected_id": "sku-01183"}
+{"query_id": "Q-GB-0004", "candidates": ["sku-04219"], "decision": "auto_accept", "selected_id": "sku-04219"}
+{"query_id": "Q-GB-0005", "candidates": ["sku-00104"], "decision": "auto_accept", "selected_id": "sku-00104"}
+{"query_id": "Q-GB-0006", "candidates": ["sku-07906"], "decision": "auto_accept", "selected_id": "sku-07906"}
+{"query_id": "Q-GB-0007", "candidates": ["sku-03921"], "decision": "auto_accept", "selected_id": "sku-03921"}
+{"query_id": "Q-GB-0008", "candidates": ["sku-05286"], "decision": "auto_accept", "selected_id": "sku-05286"}
+{"query_id": "Q-GB-0009", "candidates": ["sku-06812"], "decision": "auto_accept", "selected_id": "sku-06812"}
+{"query_id": "Q-GB-0010", "candidates": ["sku-09223"], "decision": "auto_accept", "selected_id": "sku-09223"}
+{"query_id": "Q-GB-0011", "candidates": ["sku-08181"], "decision": "auto_accept", "selected_id": "sku-08181"}
+{"query_id": "Q-GB-0012", "candidates": ["sku-07842"], "decision": "auto_accept", "selected_id": "sku-07842"}
+{"query_id": "Q-GB-0013", "candidates": ["sku-04932"], "decision": "auto_accept", "selected_id": "sku-04932"}
+{"query_id": "Q-GB-0014", "candidates": ["sku-08265"], "decision": "auto_accept", "selected_id": "sku-08265"}
+{"query_id": "Q-GB-0015", "candidates": ["sku-07356", "sku-00181"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0016", "candidates": ["sku-05537"], "decision": "auto_accept", "selected_id": "sku-05537"}
+{"query_id": "Q-GB-0017", "candidates": ["sku-02428"], "decision": "auto_accept", "selected_id": "sku-02428"}
+{"query_id": "Q-GB-0018", "candidates": ["sku-06631"], "decision": "auto_accept", "selected_id": "sku-06631"}
+{"query_id": "Q-GB-0019", "candidates": ["sku-08824"], "decision": "auto_accept", "selected_id": "sku-08824"}
+{"query_id": "Q-GB-0020", "candidates": ["sku-05845", "sku-02900"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0021", "candidates": ["sku-02477"], "decision": "auto_accept", "selected_id": "sku-02477"}
+{"query_id": "Q-GB-0022", "candidates": ["sku-08333"], "decision": "auto_accept", "selected_id": "sku-08333"}
+{"query_id": "Q-GB-0023", "candidates": ["sku-01745"], "decision": "auto_accept", "selected_id": "sku-01745"}
+{"query_id": "Q-GB-0024", "candidates": ["sku-04045"], "decision": "auto_accept", "selected_id": "sku-04045"}
+{"query_id": "Q-GB-0025", "candidates": ["sku-00260", "sku-03369"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0026", "candidates": ["sku-04171", "sku-02470"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0027", "candidates": ["sku-01485"], "decision": "auto_accept", "selected_id": "sku-01485"}
+{"query_id": "Q-GB-0028", "candidates": ["sku-03451"], "decision": "auto_accept", "selected_id": "sku-03451"}
+{"query_id": "Q-GB-0029", "candidates": ["sku-02457"], "decision": "auto_accept", "selected_id": "sku-02457"}
+{"query_id": "Q-GB-0030", "candidates": ["sku-09220", "sku-01027"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0031", "candidates": ["sku-09130"], "decision": "auto_accept", "selected_id": "sku-09130"}
+{"query_id": "Q-GB-0032", "candidates": ["sku-06386"], "decision": "auto_accept", "selected_id": "sku-06386"}
+{"query_id": "Q-GB-0033", "candidates": ["sku-05137"], "decision": "auto_accept", "selected_id": "sku-05137"}
+{"query_id": "Q-GB-0034", "candidates": ["sku-05352"], "decision": "auto_accept", "selected_id": "sku-05352"}
+{"query_id": "Q-GB-0035", "candidates": ["sku-00207"], "decision": "auto_accept", "selected_id": "sku-00207"}
+{"query_id": "Q-GB-0036", "candidates": ["sku-08847"], "decision": "auto_accept", "selected_id": "sku-08847"}
+{"query_id": "Q-GB-0037", "candidates": ["sku-03350"], "decision": "auto_accept", "selected_id": "sku-03350"}
+{"query_id": "Q-GB-0038", "candidates": ["sku-00266"], "decision": "auto_accept", "selected_id": "sku-00266"}
+{"query_id": "Q-GB-0039", "candidates": ["sku-06779"], "decision": "auto_accept", "selected_id": "sku-06779"}
+{"query_id": "Q-GB-0040", "candidates": ["sku-04181"], "decision": "auto_accept", "selected_id": "sku-04181"}
+{"query_id": "Q-GB-0041", "candidates": ["sku-05556"], "decision": "auto_accept", "selected_id": "sku-05556"}
+{"query_id": "Q-GB-0042", "candidates": ["sku-07843", "sku-07298"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0043", "candidates": ["sku-03583"], "decision": "auto_accept", "selected_id": "sku-03583"}
+{"query_id": "Q-GB-0044", "candidates": ["sku-07752"], "decision": "auto_accept", "selected_id": "sku-07752"}
+{"query_id": "Q-GB-0045", "candidates": ["sku-05876"], "decision": "auto_accept", "selected_id": "sku-05876"}
+{"query_id": "Q-GB-0046", "candidates": ["sku-02791", "sku-08910"], "decision": "auto_accept", "selected_id": "sku-02791"}
+{"query_id": "Q-GB-0047", "candidates": ["sku-01918"], "decision": "auto_accept", "selected_id": "sku-01918"}
+{"query_id": "Q-GB-0048", "candidates": ["sku-01816", "sku-02885"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0049", "candidates": ["sku-09563", "sku-04772"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0050", "candidates": ["sku-02746", "sku-05251", "sku-06917"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0051", "candidates": ["sku-08222"], "decision": "auto_accept", "selected_id": "sku-08222"}
+{"query_id": "Q-GB-0052", "candidates": ["sku-00833"], "decision": "auto_accept", "selected_id": "sku-00833"}
+{"query_id": "Q-GB-0053", "candidates": ["sku-08483", "sku-01502"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0054", "candidates": ["sku-04953"], "decision": "auto_accept", "selected_id": "sku-04953"}
+{"query_id": "Q-GB-0055", "candidates": ["sku-06032"], "decision": "auto_accept", "selected_id": "sku-06032"}
+{"query_id": "Q-GB-0056", "candidates": ["sku-06028", "sku-07548", "sku-01220", "sku-02111", "sku-01381", "sku-03201", "sku-03616"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0057", "candidates": ["sku-01220", "sku-06028", "sku-02111", "sku-01381", "sku-03201", "sku-02564"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0058", "candidates": ["sku-03997", "sku-05317"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0059", "candidates": ["sku-05850", "sku-02006", "sku-05922"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0060", "candidates": ["sku-03302", "sku-05362"], "decision": "auto_accept", "selected_id": "sku-03302"}
+{"query_id": "Q-GB-0061", "candidates": ["sku-07078", "sku-07950", "sku-00004"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0062", "candidates": ["sku-01683"], "decision": "auto_accept", "selected_id": "sku-01683"}
+{"query_id": "Q-GB-0063", "candidates": ["sku-00404"], "decision": "auto_accept", "selected_id": "sku-00404"}
+{"query_id": "Q-GB-0064", "candidates": ["sku-08593"], "decision": "auto_accept", "selected_id": "sku-08593"}
+{"query_id": "Q-GB-0065", "candidates": ["sku-02351"], "decision": "auto_accept", "selected_id": "sku-02351"}
+{"query_id": "Q-GB-0066", "candidates": ["sku-02201", "sku-06340"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0067", "candidates": ["sku-01559"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0068", "candidates": ["sku-02917"], "decision": "auto_accept", "selected_id": "sku-02917"}
+{"query_id": "Q-GB-0069", "candidates": ["sku-09029"], "decision": "auto_accept", "selected_id": "sku-09029"}
+{"query_id": "Q-GB-0070", "candidates": ["sku-06029"], "decision": "auto_accept", "selected_id": "sku-06029"}
+{"query_id": "Q-GB-0071", "candidates": ["sku-03113"], "decision": "auto_accept", "selected_id": "sku-03113"}
+{"query_id": "Q-GB-0072", "candidates": ["sku-09254", "sku-08975", "sku-06635", "sku-04241"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0073", "candidates": ["sku-07337"], "decision": "auto_accept", "selected_id": "sku-07337"}
+{"query_id": "Q-GB-0074", "candidates": ["sku-02609"], "decision": "auto_accept", "selected_id": "sku-02609"}
+{"query_id": "Q-GB-0075", "candidates": ["sku-09217"], "decision": "auto_accept", "selected_id": "sku-09217"}
+{"query_id": "Q-GB-0076", "candidates": ["sku-03849", "sku-06204"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0077", "candidates": ["sku-07441"], "decision": "auto_accept", "selected_id": "sku-07441"}
+{"query_id": "Q-GB-0078", "candidates": ["sku-07950", "sku-00004", "sku-07078", "sku-07226"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0079", "candidates": ["sku-05170"], "decision": "auto_accept", "selected_id": "sku-05170"}
+{"query_id": "Q-GB-0080", "candidates": ["sku-04551"], "decision": "auto_accept", "selected_id": "sku-04551"}
+{"query_id": "Q-GB-0081", "candidates": ["sku-00308", "sku-05572"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0082", "candidates": ["sku-08679"], "decision": "auto_accept", "selected_id": "sku-08679"}
+{"query_id": "Q-GB-0083", "candidates": ["sku-06302"], "decision": "auto_accept", "selected_id": "sku-06302"}
+{"query_id": "Q-GB-0084", "candidates": ["sku-04562", "sku-05817"], "decision": "auto_accept", "selected_id": "sku-04562"}
+{"query_id": "Q-GB-0085", "candidates": ["sku-02155"], "decision": "auto_accept", "selected_id": "sku-02155"}
+{"query_id": "Q-GB-0086", "candidates": ["sku-05362", "sku-03302"], "decision": "auto_accept", "selected_id": "sku-05362"}
+{"query_id": "Q-GB-0087", "candidates": ["sku-02696"], "decision": "auto_accept", "selected_id": "sku-02696"}
+{"query_id": "Q-GB-0088", "candidates": ["sku-00689"], "decision": "auto_accept", "selected_id": "sku-00689"}
+{"query_id": "Q-GB-0089", "candidates": ["sku-02574"], "decision": "auto_accept", "selected_id": "sku-02574"}
+{"query_id": "Q-GB-0090", "candidates": ["sku-02570", "sku-00297"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0091", "candidates": ["sku-08931", "sku-02564"], "decision": "auto_accept", "selected_id": "sku-08931"}
+{"query_id": "Q-GB-0092", "candidates": ["sku-05755"], "decision": "auto_accept", "selected_id": "sku-05755"}
+{"query_id": "Q-GB-0093", "candidates": ["sku-01982"], "decision": "auto_accept", "selected_id": "sku-01982"}
+{"query_id": "Q-GB-0094", "candidates": ["sku-01408"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0095", "candidates": ["sku-03590"], "decision": "auto_accept", "selected_id": "sku-03590"}
+{"query_id": "Q-GB-0096", "candidates": ["sku-03295", "sku-02020"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0097", "candidates": ["sku-09514"], "decision": "auto_accept", "selected_id": "sku-09514"}
+{"query_id": "Q-GB-0098", "candidates": ["sku-03899"], "decision": "auto_accept", "selected_id": "sku-03899"}
+{"query_id": "Q-GB-0099", "candidates": ["sku-08153", "sku-03080", "sku-02939", "sku-02484", "sku-08195"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0100", "candidates": ["sku-08031", "sku-07781"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0101", "candidates": ["sku-00111", "sku-04186", "sku-01746"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0102", "candidates": ["sku-00181", "sku-07356"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0103", "candidates": ["sku-01589"], "decision": "auto_accept", "selected_id": "sku-01589"}
+{"query_id": "Q-GB-0104", "candidates": ["sku-00865"], "decision": "auto_accept", "selected_id": "sku-00865"}
+{"query_id": "Q-GB-0105", "candidates": ["sku-08154"], "decision": "auto_accept", "selected_id": "sku-08154"}
+{"query_id": "Q-GB-0106", "candidates": ["sku-06512"], "decision": "auto_accept", "selected_id": "sku-06512"}
+{"query_id": "Q-GB-0107", "candidates": ["sku-00864"], "decision": "auto_accept", "selected_id": "sku-00864"}
+{"query_id": "Q-GB-0108", "candidates": ["sku-04850"], "decision": "auto_accept", "selected_id": "sku-04850"}
+{"query_id": "Q-GB-0109", "candidates": ["sku-00744"], "decision": "auto_accept", "selected_id": "sku-00744"}
+{"query_id": "Q-GB-0110", "candidates": ["sku-03604", "sku-07629", "sku-00013"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0111", "candidates": ["sku-06510", "sku-07016"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0112", "candidates": ["sku-01922"], "decision": "auto_accept", "selected_id": "sku-01922"}
+{"query_id": "Q-GB-0113", "candidates": ["sku-09373"], "decision": "auto_accept", "selected_id": "sku-09373"}
+{"query_id": "Q-GB-0114", "candidates": ["sku-00834", "sku-06225"], "decision": "auto_accept", "selected_id": "sku-00834"}
+{"query_id": "Q-GB-0115", "candidates": ["sku-04050"], "decision": "auto_accept", "selected_id": "sku-04050"}
+{"query_id": "Q-GB-0116", "candidates": ["sku-02204", "sku-07894", "sku-01830"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0117", "candidates": ["sku-02007"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0118", "candidates": ["sku-09201"], "decision": "auto_accept", "selected_id": "sku-09201"}
+{"query_id": "Q-GB-0119", "candidates": ["sku-04985"], "decision": "auto_accept", "selected_id": "sku-04985"}
+{"query_id": "Q-GB-0120", "candidates": ["sku-04590"], "decision": "auto_accept", "selected_id": "sku-04590"}
+{"query_id": "Q-GB-0121", "candidates": ["sku-06311"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0122", "candidates": ["sku-01030", "sku-00184"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0123", "candidates": ["sku-05322"], "decision": "auto_accept", "selected_id": "sku-05322"}
+{"query_id": "Q-GB-0124", "candidates": ["sku-05607"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0125", "candidates": ["sku-00985"], "decision": "auto_accept", "selected_id": "sku-00985"}
+{"query_id": "Q-GB-0126", "candidates": ["sku-01885"], "decision": "auto_accept", "selected_id": "sku-01885"}
+{"query_id": "Q-GB-0127", "candidates": ["sku-00229"], "decision": "auto_accept", "selected_id": "sku-00229"}
+{"query_id": "Q-GB-0128", "candidates": ["sku-07687"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0129", "candidates": ["sku-04973"], "decision": "auto_accept", "selected_id": "sku-04973"}
+{"query_id": "Q-GB-0130", "candidates": ["sku-00772"], "decision": "auto_accept", "selected_id": "sku-00772"}
+{"query_id": "Q-GB-0131", "candidates": ["sku-02833"], "decision": "auto_accept", "selected_id": "sku-02833"}
+{"query_id": "Q-GB-0132", "candidates": ["sku-03784"], "decision": "auto_accept", "selected_id": "sku-03784"}
+{"query_id": "Q-GB-0133", "candidates": ["sku-01272"], "decision": "auto_accept", "selected_id": "sku-01272"}
+{"query_id": "Q-GB-0134", "candidates": ["sku-02200", "sku-09075", "sku-03883"], "decision": "auto_accept", "selected_id": "sku-02200"}
+{"query_id": "Q-GB-0135", "candidates": ["sku-03135"], "decision": "auto_accept", "selected_id": "sku-03135"}
+{"query_id": "Q-GB-0136", "candidates": ["sku-03541"], "decision": "auto_accept", "selected_id": "sku-03541"}
+{"query_id": "Q-GB-0137", "candidates": ["sku-02566"], "decision": "auto_accept", "selected_id": "sku-02566"}
+{"query_id": "Q-GB-0138", "candidates": ["sku-05819"], "decision": "auto_accept", "selected_id": "sku-05819"}
+{"query_id": "Q-GB-0139", "candidates": ["sku-05720"], "decision": "auto_accept", "selected_id": "sku-05720"}
+{"query_id": "Q-GB-0140", "candidates": ["sku-09083"], "decision": "auto_accept", "selected_id": "sku-09083"}
+{"query_id": "Q-GB-0141", "candidates": ["sku-07566"], "decision": "auto_accept", "selected_id": "sku-07566"}
+{"query_id": "Q-GB-0142", "candidates": ["sku-01940"], "decision": "auto_accept", "selected_id": "sku-01940"}
+{"query_id": "Q-GB-0143", "candidates": ["sku-02105"], "decision": "auto_accept", "selected_id": "sku-02105"}
+{"query_id": "Q-GB-0144", "candidates": ["sku-08294"], "decision": "auto_accept", "selected_id": "sku-08294"}
+{"query_id": "Q-GB-0145", "candidates": ["sku-04644"], "decision": "auto_accept", "selected_id": "sku-04644"}
+{"query_id": "Q-GB-0146", "candidates": ["sku-00184"], "decision": "auto_accept", "selected_id": "sku-00184"}
+{"query_id": "Q-GB-0147", "candidates": ["sku-07687"], "decision": "auto_accept", "selected_id": "sku-07687"}
+{"query_id": "Q-GB-0148", "candidates": ["sku-06882", "sku-08983"], "decision": "needs_human", "selected_id": null}
+{"query_id": "Q-GB-0149", "candidates": ["sku-04151"], "decision": "auto_accept", "selected_id": "sku-04151"}
+{"query_id": "Q-GB-0150", "candidates": ["sku-09075", "sku-02200"], "decision": "auto_accept", "selected_id": "sku-09075"}

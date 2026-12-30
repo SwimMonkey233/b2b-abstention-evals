@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2b-abstention-evals"
+version = "1.0.0"
+description = "Selective abstention & asymmetric error cost in B2B SKU matching — v1: industrial piping (9,718 SKUs / 726 queries)."
+readme = "README.md"
+license = {text = "MIT"}
+classifiers = ["License :: OSI Approved :: MIT License"]
+requires-python = ">=3.10"
+dependencies = [
+    "ir-measures>=0.4.3",
+    "rank-bm25>=0.2.2",
+    "jieba>=0.42.1",
+]
+
+[project.optional-dependencies]
+stats = ["ranx>=0.3.21"]
+embedding = ["sentence-transformers>=3.0", "torch>=2.2", "numpy>=1.26"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+b2b-eval = "b2b_abstention_evals.evaluator:main"
+b2b-bm25 = "b2b_abstention_evals.bm25_baseline:main"
+b2b-embed = "b2b_abstention_evals.embedding_baseline:main"
+b2b-llm = "b2b_abstention_evals.llm_baseline:main"
+
+[tool.setuptools.packages.find]
+include = ["b2b_abstention_evals*"]
